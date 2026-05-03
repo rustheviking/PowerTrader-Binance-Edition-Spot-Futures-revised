@@ -1,0 +1,21 @@
+{
+  "orders": {
+    "ETH": {
+      "coin": "ETH",
+      "sl_id": 0,
+      "tp1_id": 0,
+      "tp2_id": 0,
+      "sl_price": 0.0,
+      "tp1_price": 0.0,
+      "tp2_price": 0.0,
+      "avg_entry": 2392.110214286,
+      "qty": 0.14,
+      "trail_best": 2392.110214286,
+      "trail_sl": 0.0,
+      "tp1_filled": false,
+      "tp2_filled": false,
+      "trail_id": 0
+    }
+  },
+  "ts": 1776843982.0180285
+}

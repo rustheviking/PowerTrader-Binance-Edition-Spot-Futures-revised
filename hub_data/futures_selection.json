@@ -1,0 +1,64 @@
+{
+  "ts": 1777449900.532076,
+  "ts_str": "2026-04-29 16:05:00",
+  "kill_switch": false,
+  "selected": [],
+  "active_symbols": [],
+  "long_symbols": [
+    "BTC",
+    "ETH",
+    "DOGE",
+    "ARB",
+    "LINK",
+    "OP"
+  ],
+  "decisions": [],
+  "rejected": [
+    {
+      "symbol": "BTC",
+      "reason": "LONG=5 present \u2014 conflicting signal"
+    },
+    {
+      "symbol": "ETH",
+      "reason": "LONG=5 present \u2014 conflicting signal"
+    },
+    {
+      "symbol": "BNB",
+      "reason": "SHORT=2<3(required)"
+    },
+    {
+      "symbol": "SOL",
+      "reason": "SHORT=1<3(required)"
+    },
+    {
+      "symbol": "XRP",
+      "reason": "SHORT=2<3(required)"
+    },
+    {
+      "symbol": "DOGE",
+      "reason": "Price above EMA \u2014 no short bias"
+    },
+    {
+      "symbol": "ARB",
+      "reason": "LONG=5 present \u2014 conflicting signal"
+    },
+    {
+      "symbol": "AVAX",
+      "reason": "SHORT=2<3(required)"
+    },
+    {
+      "symbol": "LINK",
+      "reason": "LONG=5 present \u2014 conflicting signal"
+    },
+    {
+      "symbol": "OP",
+      "reason": "LONG=5 present \u2014 conflicting signal"
+    }
+  ],
+  "rotation_state": {
+    "active": {},
+    "decisions": [],
+    "ts": 1777449900.532076
+  },
+  "total_allocated": 0
+}

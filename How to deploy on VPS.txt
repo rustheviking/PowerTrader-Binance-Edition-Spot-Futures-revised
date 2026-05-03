@@ -1,0 +1,17 @@
+# 1. Copy your PowerTrader folder to VPS
+scp -r PowerTrader/ root@your-vps-ip:/tmp/
+
+# 2. Run install (as root)
+sudo bash /tmp/PowerTrader/vps_setup.sh install
+
+# 3. Set your mode
+sudo bash vps_setup.sh mode spot_live
+
+# 4. Run training (optional but recommended)
+sudo bash vps_setup.sh train
+
+# 5. Start
+sudo bash vps_setup.sh start
+
+# 6. Check status
+sudo bash vps_setup.sh status

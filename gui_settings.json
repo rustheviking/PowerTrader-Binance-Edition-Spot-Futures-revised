@@ -1,0 +1,110 @@
+{
+  "coins": [
+    "BTC",
+    "ETH",
+    "BNB",
+    "SOL",
+    "XRP",
+    "DOGE",
+    "ARB",
+    "AVAX",
+    "LINK",
+    "OP"
+  ],
+  "neural_folder": "C:\\Users\\User\\Desktop\\PowerTrader Binance Edition - Spot & Futures (REFACTORED)\\PowerTrader_Refactored (6) New Version\\PowerTrader",
+  "trade_start_level": 3,
+  "start_allocation_pct": 0.5,
+  "dca_levels": [
+    -2.5,
+    -5.0,
+    -10.0,
+    -20.0,
+    -30.0,
+    -40.0,
+    -50.0
+  ],
+  "max_dca_buys_per_24h": 2,
+  "usdt_reserve_pct": 0.0,
+  "max_coin_exposure_pct": 1.0,
+  "max_concurrent_trades": 10,
+  "telegram_token": "8623146790:AAHwwVS9IHEg9F0avNul19uJm2bmLvCMhqk",
+  "telegram_chat_id": "8765159786",
+  "testnet": true,
+  "spot_mode": "demo",
+  "futures_mode": "demo",
+  "futures_leverage": 10,
+  "futures_dca_levels": [
+    2.5,
+    5.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0
+  ],
+  "futures_testnet": true,
+  "active_mode": "FUTURES  DEMO",
+  "profiles": {
+    "spot_live": {
+      "coins": [
+        "BTC",
+        "BNB",
+        "ETH"
+      ],
+      "trade_start_level": 3,
+      "start_allocation_pct": 0.5,
+      "dca_levels": [
+        -2.5,
+        -5.0,
+        -10.0,
+        -20.0,
+        -30.0,
+        -40.0,
+        -50.0
+      ],
+      "max_dca_buys_per_24h": 2,
+      "usdt_reserve_pct": 0.0,
+      "max_coin_exposure_pct": 1.0,
+      "max_concurrent_trades": 1,
+      "futures_leverage": 1,
+      "futures_dca_levels": [
+        2.5,
+        5.0,
+        10.0,
+        20.0,
+        30.0,
+        40.0,
+        50.0
+      ]
+    },
+    "futures_demo": {
+      "futures_leverage": 10,
+      "futures_dca_levels": [
+        2.5,
+        5.0,
+        10.0,
+        20.0,
+        30.0,
+        40.0,
+        50.0
+      ],
+      "start_allocation_pct": 0.5,
+      "max_dca_buys_per_24h": 5,
+      "usdt_reserve_pct": 0.0,
+      "max_coin_exposure_pct": 1.0,
+      "max_concurrent_trades": 10,
+      "coins": [
+        "BTC",
+        "ETH",
+        "BNB",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "ARB",
+        "AVAX",
+        "LINK",
+        "OP"
+      ]
+    }
+  }
+}

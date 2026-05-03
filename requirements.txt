@@ -1,0 +1,18 @@
+# PowerTrader — Binance Edition
+# Install: pip install -r requirements.txt
+
+# ── Core trading & exchange ────────────────────────────────────────────────
+python-binance>=1.0.19        # Binance REST + WebSocket client
+
+# ── Credential security ────────────────────────────────────────────────────
+cryptography>=42.0.0          # Fernet AES-256 encryption for vault fallback
+keyring>=24.0.0               # OS keychain (Windows / macOS / Linux SecretService)
+
+# ── Neural / ML (optional — stat fallback used if missing) ────────────────
+numpy>=1.26.0
+scikit-learn>=1.4.0
+tensorflow>=2.15.0            # or: tensorflow-cpu (saves ~2GB disk)
+
+# ── GUI ────────────────────────────────────────────────────────────────────
+# tkinter ships with Python on Windows/macOS.
+# On Ubuntu/Debian if missing:  sudo apt install python3-tk

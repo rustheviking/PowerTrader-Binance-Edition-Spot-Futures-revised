@@ -1,0 +1,5 @@
+{"ts": 1776163167.8776717, "coin": "BTC", "action": "SHORT", "tag": "ENTRY", "price": 74458.9, "usdt": 800.0, "short_lvl": 5, "rsi": 72.28854184613641, "leverage": 1}
+{"ts": 1776163178.1647725, "coin": "ETH", "action": "SHORT", "tag": "ENTRY", "price": 2380.487202797, "usdt": 340.43, "short_lvl": 5, "rsi": 77.18212070061983, "leverage": 1}
+{"ts": 1776468506.7971117, "coin": "BTC", "action": "SHORT", "tag": "DCA", "price": 77016.8, "avg_entry": 77016.5, "usdt": 5002.59572602, "dca_index": 1, "pnl_pct": -3.435318007652556, "multiplier": 2}
+{"ts": 1776843978.954136, "coin": "BTC", "action": "SHORT", "tag": "ENTRY", "price": 78041.0, "usdt": 797.41, "short_lvl": 5, "rsi": 72.44411417815292, "leverage": 1, "smc_score": 9, "smc_quality": "A", "regime_4h": "RANGE"}
+{"ts": 1776843981.6336644, "coin": "ETH", "action": "SHORT", "tag": "ENTRY", "price": 2392.110214286, "usdt": 335.02, "short_lvl": 5, "rsi": 72.1114692167372, "leverage": 1, "smc_score": 8, "smc_quality": "B", "regime_4h": "RANGE"}

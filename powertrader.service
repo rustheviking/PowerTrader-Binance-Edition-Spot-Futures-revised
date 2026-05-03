@@ -1,0 +1,51 @@
+[Unit]
+Description=PowerTrader Binance Edition — Autonomous Trading Bot
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=300
+StartLimitBurst=5
+
+[Service]
+# Security: run as dedicated user, not root
+User=powertrader
+Group=powertrader
+WorkingDirectory=/home/powertrader/powertrader
+
+# Executable
+ExecStart=/usr/bin/python3 /home/powertrader/powertrader/start_headless.py --mode spot_live
+ExecStop=/bin/kill -TERM $MAINPID
+
+# Restart policy
+Restart=always
+RestartSec=10
+TimeoutStopSec=30
+
+# Logging
+StandardOutput=append:/home/powertrader/powertrader/logs/powertrader.log
+StandardError=append:/home/powertrader/powertrader/logs/powertrader_error.log
+
+# Environment
+Environment="PYTHONUNBUFFERED=1"
+Environment="TF_CPP_MIN_LOG_LEVEL=3"
+Environment="TF_ENABLE_ONEDNN_OPTS=0"
+
+# Resource limits (prevent OOM from TensorFlow)
+MemoryMax=2G
+MemorySwapMax=512M
+CPUQuota=80%
+
+# Security hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/home/powertrader/powertrader
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictNamespaces=true
+RestrictRealtime=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,47 @@
+{
+  "BTC": {
+    "in_trade": false,
+    "entry_price": 0.0,
+    "avg_cost": 0.0,
+    "total_usdt_spent": 0.0,
+    "dca_index": 0,
+    "dca_buy_times": [],
+    "has_dca": false,
+    "trail_high": 0.0,
+    "limit_order_id": 0,
+    "limit_order_price": 0.0,
+    "profit_margin": 0.04,
+    "smc_tp_price": 0.0,
+    "smc_tp_reason": ""
+  },
+  "BNB": {
+    "in_trade": false,
+    "entry_price": 0.0,
+    "avg_cost": 0.0,
+    "total_usdt_spent": 0.0,
+    "dca_index": 0,
+    "dca_buy_times": [],
+    "has_dca": false,
+    "trail_high": 0.0,
+    "limit_order_id": 0,
+    "limit_order_price": 0.0,
+    "profit_margin": 0.04,
+    "smc_tp_price": 0.0,
+    "smc_tp_reason": ""
+  },
+  "ETH": {
+    "in_trade": false,
+    "entry_price": 0.0,
+    "avg_cost": 0.0,
+    "total_usdt_spent": 0.0,
+    "dca_index": 0,
+    "dca_buy_times": [],
+    "has_dca": false,
+    "trail_high": 0.0,
+    "limit_order_id": 0,
+    "limit_order_price": 0.0,
+    "profit_margin": 0.04,
+    "smc_tp_price": 0.0,
+    "smc_tp_reason": ""
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "investors": [
+    {
+      "name": "Me",
+      "capital": 39.69,
+      "joined_ts": 1773936000.0
+    }
+  ],
+  "withdrawals": [],
+  "trades": [
+    {
+      "ts": 1774264373.349612,
+      "label": "BTC LIMIT",
+      "profit": 0.25585026853425674
+    },
+    {
+      "ts": 1775458824.097165,
+      "label": "ETH LIMIT",
+      "profit": 1.0351243056999948,
+      "active_investors": [
+        "Me"
+      ]
+    }
+  ]
+}

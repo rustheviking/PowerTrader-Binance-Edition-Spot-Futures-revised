@@ -1,0 +1,5 @@
+{"ts": 1774251765.4324498, "coin": "BTC", "action": "BUY", "tag": "ENTRY", "price": 68248.9, "avg_cost": 68248.9, "usdt": 5.490864876, "long_lvl": 5, "rsi": 45.22097433792433}
+{"ts": 1774264373.349612, "coin": "BTC", "action": "SELL", "tag": "LIMIT", "price": 71429.0, "avg_cost": 68248.9, "usdt": 5.490864876, "dca_index": 0, "pnl_pct": 4.659562278659445, "profit_usdt": 0.25585026853425674}
+{"ts": 1774523538.386852, "coin": "ETH", "action": "BUY", "tag": "ENTRY", "price": 2069.69, "avg_cost": 2069.71, "usdt": 14.600972997000001, "long_lvl": 4, "rsi": 21.944257119080348}
+{"ts": 1774611981.6619687, "coin": "ETH", "action": "BUY", "tag": "DCA", "price": 1994.99, "avg_cost": 2025.055747126437, "usdt": 20.8107026973, "dca_index": 1, "pnl_pct": -3.6101676080223815, "multiplier": 2}
+{"ts": 1775458824.097165, "coin": "ETH", "action": "SELL", "tag": "LIMIT", "price": 2118.9999999999995, "avg_cost": 2025.055747126437, "usdt": 35.4116756943, "dca_index": 1, "pnl_pct": 2.9231158520595297, "profit_usdt": 1.0351243056999948}
